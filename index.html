@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sher Zablan portfolio</title>
+<meta name="claude:search" content="Personal portfolio and resume website of Sher (Alsher) Zablan, a cybersecurity student. Shows selected work in AI data tasks, event coordination and live selling, with certifications and a resume view. Clean single-page layout with large photos and a blue accent.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* single column, ruled sections, big covers */
+:root{--bg:#f7f8fa;--ink:#151a23;--mute:#566071;--line:#dce0e7;--accent:#1f4fd8;--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131a;--ink:#e9edf4;--mute:#9ca6b8;--line:#262d39;--accent:#86a8ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f131a;--ink:#e9edf4;--mute:#9ca6b8;--line:#262d39;--accent:#86a8ff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body)}
+.wrap{max-width:920px;margin:auto;padding:0 20px}img{display:block;max-width:100%;height:auto}
+a{color:var(--accent);text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:22px 0}nav a{color:var(--ink);text-decoration:none}nav div{display:flex;gap:22px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;margin-bottom:28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#top"><b>Sher Zablan</b></a><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding:30px 0 64px}
+h1{font-size:clamp(44px,8vw,76px);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero p{color:var(--mute);font-size:19px;max-width:30em}
+.hero img{border-radius:14px;width:100%}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font:500 16px var(--body);padding:11px 20px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:var(--accent)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{max-width:320px}}
+</style>
+<header class="hero" id="top">
+<div><h1>Hi, I'm Sher.</h1>
+<p>I'm a second-year cybersecurity student from Angeles City, Philippines. I evaluate AI outputs, transcribe Tagalog audio, clip videos, help run events and sell live on camera.</p>
+<div class="btns"><button class="btn" id="openResume">View resume</button><a class="btn alt" href="#contact">Contact me</a></div></div>
+<img src="img/portrait.jpg" width="900" height="1125" alt="Sher Zablan in a black suit and tie">
+</header>
+
+<style>
+.job{margin-bottom:64px}.job:last-child{margin-bottom:0}
+.job h3{font-size:24px;margin:18px 0 4px}.meta{color:var(--accent);font-size:15px;font-weight:500}.job p{max-width:62ch;color:var(--mute);margin-top:6px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shots img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.cover{border-radius:14px;background:#131c33;color:#e9edf4;padding:36px 28px}
+.wave{display:flex;align-items:center;gap:4px;height:90px;margin-bottom:24px}.wave i{flex:1;background:#86a8ff;border-radius:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid #3b486b;border-radius:99px;padding:3px 12px;font-size:14px}
+.split{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center}.split img{border-radius:14px;width:100%}.split h3{margin-top:0}
+@media(max-width:640px){.shots{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.split img{max-width:280px}}
+</style>
+<section id="work"><h2>Selected work ↘</h2>
+<article class="job">
+<div class="cover"><div class="wave" id="wave" aria-hidden="true"></div><div class="tags"><span>Response evaluation</span><span>Image and video comparison</span><span>Audio transcription</span><span>Written feedback</span></div></div>
+<h3>AI data work</h3><div class="meta">Appen, Dec 2026 to present · Outlier AI, Nov to Dec 2026</div>
+<p>At Appen I transcribe Tagalog audio. At Outlier I rated AI-generated responses for accuracy, quality and clarity, and wrote feedback to help improve them.</p></article>
+<article class="job">
+<div class="shots"><img src="img/booth.jpg" alt="Event Buddy Productions booth with red drapes and flowers"><img src="img/forum.jpg" alt="Group photo at a scientific forum"><img src="img/venue.jpg" alt="Venue with red floral backdrop and curved table"><img src="img/wedding.jpg" alt="Wedding reception photo on stage"></div>
+<h3>Event coordination</h3><div class="meta">Event Buddy Productions, Feb 2026 to present</div>
+<p>I help weddings, school events, birthday parties and celebrity events run smoothly, keeping the team in sync and guests comfortable.</p></article>
+<article class="job split">
+<img src="img/live.jpg" alt="Sher hosting a Dr. G live selling session with a co-host">
+<div><h3>Live selling for Dr. G</h3><div class="meta">XMedia Corporation, Sep to Nov 2026</div>
+<p>I hosted TikTok live sessions once or twice a week for 100 to 600 viewers, presenting skincare products and answering questions in real time.</p></div></article>
+<article class="job split">
+<img src="img/clip.jpg" width="263" height="492" alt="Short video clip titled That is NOT a gummy bear, showing 35K views">
+<div><h3>Video clipping</h3><div class="meta">Content Rewards, Dec 2026 to present</div>
+<p>I edit short video clips for online video marketing. The clip shown here has 35K views.</p></div></article>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}.cols h3{font-size:19px;margin-bottom:10px}
+ul{list-style:none}li{padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}li small{display:block;color:var(--mute);font-size:14px}
+.lead{font:600 clamp(22px,3.4vw,30px)/1.35 var(--display);margin-bottom:36px;max-width:26em}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+</style>
+<section id="about"><h2>About</h2>
+<p class="lead">I'm comfortable both on camera and in person, and I pay close attention to detail. I'm looking for AI evaluation or annotation work.</p>
+<div class="cols">
+<div><h3>Education</h3><ul>
+<li>Holy Angel University<small>BS Information Technology, Cybersecurity · 2025 to present · Dean's Lister as a freshman</small></li>
+<li>Angeles University Foundation<small>Senior High School, STEM · 2023 to 2025</small></li></ul>
+<h3 style="margin-top:28px">Organizations</h3><ul>
+<li>Cybersecurity Intelligence Alliance<small>Member since Jun 2026</small></li>
+<li>League of Outstanding Programmers<small>Member since Jun 2026</small></li>
+<li>Code Geeks<small>Member, Jun 2025 to Mar 2026</small></li></ul></div>
+<div><h3>Certifications</h3><ul>
+<li>Google AI Professional<small>Google</small></li><li>Python Data Structures<small>CodeChum</small></li><li>JavaScript Essentials 1<small>Cisco Networking Academy</small></li><li>Git Training<small>Simplilearn</small></li><li>Legacy Responsive Web Design<small>freeCodeCamp</small></li><li>Introduction to Figma<small>Simplilearn</small></li></ul>
+<h3 style="margin-top:28px">Languages</h3><p>Tagalog (native) and English</p></div>
+</div></section>
+
+<style>
+.mail{font:800 clamp(24px,5.5vw,44px) var(--display);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mute);font-size:14px}
+dialog{margin:auto;width:min(760px,94vw);max-height:92vh;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:14px}dialog::backdrop{background:#000a}
+.bar{display:flex;justify-content:flex-end;gap:10px;margin-bottom:12px}
+</style>
+<section id="contact"><h2>Contact</h2>
+<p>Hiring, or have a project? Email me.</p>
+<p><a class="mail" href="mailto:alshervinz@gmail.com">alshervinz@gmail.com</a></p>
+<div class="btns"><button class="btn alt" id="copy">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/alsher-zablan-704115430" target="_blank" rel="noopener">LinkedIn</a><a class="btn alt" href="https://github.com/Sherzz12304" target="_blank" rel="noopener">GitHub</a></div></section>
+<footer>© 2026 Alsher Vinz A. Zablan</footer>
+</div>
+<dialog id="resume"><div class="bar" id="bar"><a class="btn" href="Alsher-Zablan-Resume.pdf" download>Download PDF</a><button class="btn alt" id="closeResume">Close</button></div><img src="img/resume.jpg" alt="Resume of Alsher Vinz Ambrosio Zablan"></dialog>
+<script>
+const $=id=>document.getElementById(id);
+[20,35,60,45,80,55,30,70,95,65,40,25,50,85,100,60,45,75,55,30,65,90,70,40,25,50,35,20].forEach(h=>{const b=document.createElement('i');b.style.height=h+'%';$('wave').append(b)});
+$('openResume').onclick=()=>$('resume').showModal();
+$('closeResume').onclick=()=>$('resume').close();
+$('copy').onclick=e=>navigator.clipboard.writeText('alshervinz@gmail.com').then(()=>e.target.textContent='Copied').catch(()=>e.target.textContent='Select the address above to copy');
+</script>
+</body>
+</html>
